@@ -1,0 +1,178 @@
+@media (max-width: 760px) {
+  .hero {
+    min-height: 100vh;
+  }
+
+  section {
+    padding: 68px 0;
+  }
+
+  .hero {
+    padding: 70px 20px;
+  }
+
+  .chapter-section {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    grid-template-areas:
+      "copy"
+      "album"
+      "nav";
+  }
+
+  .chapter-section:nth-child(even) {
+    grid-template-areas:
+      "copy"
+      "album"
+      "nav";
+  }
+
+  .chapter-section + .chapter-section {
+    margin-top: 30px;
+    padding-top: 30px;
+  }
+
+  .chapter-navigation {
+    margin-top: -6px;
+    padding-top: 16px;
+  }
+
+  .chapter-copy {
+    min-height: 0;
+  }
+
+  .album-frame {
+    min-height: 280px;
+  }
+
+  .album-image {
+    height: min(66vh, 480px);
+  }
+
+  .thumbnail-button {
+    flex-basis: 56px;
+    width: 56px;
+    height: 56px;
+  }
+}
+
+@media (max-width: 440px) {
+  .page-shell {
+    width: min(100% - 28px, 1120px);
+  }
+
+  .story-progress-labels {
+    font-size: 0.65rem;
+  }
+
+  .chapter-copy {
+    padding: 22px;
+  }
+
+  .chapter-step-button {
+    gap: 8px;
+    padding-right: 12px;
+    font-size: 0.75rem;
+  }
+
+  .chapter-step-button {
+    padding-left: 12px;
+  }
+
+  .chapter-arrow-icon {
+    flex-basis: 32px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .album {
+    padding: 9px;
+    border-radius: 17px;
+  }
+
+  .album-frame {
+    min-height: 235px;
+    border-radius: 10px;
+  }
+
+  .album-image {
+    height: 58vh;
+  }
+
+  .album-topline {
+    top: 12px;
+    right: 12px;
+    left: 12px;
+    font-size: 0.57rem;
+    letter-spacing: 0.1em;
+  }
+
+  .album-caption-overlay {
+    right: 15px;
+    bottom: 17px;
+    left: 15px;
+  }
+
+  .album-transport {
+    gap: 8px;
+    padding-top: 12px;
+  }
+
+  .round-control {
+    width: 37px;
+    height: 37px;
+  }
+
+  .photo-arrow-button {
+    width: 38px;
+    height: 38px;
+  }
+
+  .photo-arrow-previous {
+    left: 8px;
+  }
+
+  .photo-arrow-next {
+    right: 8px;
+  }
+
+  .album-meta {
+    gap: 7px;
+    font-size: 0.68rem;
+  }
+
+  .album-caption {
+    max-width: 115px;
+  }
+
+  .thumbnail-button {
+    flex-basis: 52px;
+    width: 52px;
+    height: 52px;
+  }
+
+  .contribution-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .qr-image {
+    width: 220px;
+    margin: 0 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+}

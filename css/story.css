@@ -1,0 +1,298 @@
+.story {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 92% 14%, rgb(199 118 91 / 9%), transparent 28rem),
+    var(--cream);
+}
+
+.story::before {
+  position: absolute;
+  top: 160px;
+  left: -190px;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgb(73 109 88 / 10%);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.next-section-button {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 25px;
+  padding: 14px 22px;
+  border: 0;
+  border-radius: 999px;
+  color: white;
+  background: var(--green);
+  box-shadow: 0 10px 24px rgb(73 109 88 / 22%);
+  cursor: pointer;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 650;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.next-section-button:hover {
+  transform: translateY(-2px);
+  background: #365642;
+  box-shadow: 0 14px 30px rgb(73 109 88 / 28%);
+}
+
+.next-section-button span {
+  font-size: 1.15rem;
+}
+
+.story-showcase {
+  position: relative;
+}
+
+.story-progress {
+  position: sticky;
+  top: 12px;
+  z-index: 20;
+  display: grid;
+  gap: 8px;
+  margin: 0 0 30px;
+  padding: 12px 16px;
+  border: 1px solid rgb(255 255 255 / 52%);
+  border-radius: 14px;
+  background: rgb(247 243 234 / 56%);
+  box-shadow: 0 8px 22px rgb(38 61 53 / 6%);
+  backdrop-filter: blur(12px);
+}
+
+.story-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  color: var(--muted);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 0.73rem;
+  font-weight: 650;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.progress-track {
+  height: 3px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e8e4da;
+}
+
+.progress-fill {
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--terracotta);
+  transition: width 420ms ease;
+}
+
+.chapter-sections {
+  position: relative;
+}
+
+.chapter-section {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.78fr) minmax(0, 1.22fr);
+  grid-template-areas:
+    "copy album"
+    "nav nav";
+  gap: 28px clamp(28px, 5vw, 60px);
+  align-items: center;
+  scroll-margin-top: 105px;
+}
+
+.chapter-section:nth-child(even) {
+  grid-template-areas:
+    "album copy"
+    "nav nav";
+}
+
+.chapter-section.is-revealing {
+  animation: chapter-reveal 600ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.chapter-section.is-awaiting-reveal {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@keyframes chapter-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+    filter: blur(2px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.chapter-section + .chapter-section {
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.chapter-navigation {
+  position: relative;
+  grid-area: nav;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  align-items: center;
+  margin-top: -6px;
+  padding-top: 18px;
+}
+
+.chapter-navigation::before {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 13px;
+  background: #dcd5c9;
+  content: "";
+}
+
+.chapter-step-button {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 54px;
+  padding: 7px 10px 7px 19px;
+  border: 1px solid var(--green);
+  border-radius: 999px;
+  color: white;
+  background: var(--green);
+  cursor: pointer;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 0.84rem;
+  font-weight: 650;
+  transition: color 180ms ease, background 180ms ease, border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.chapter-step-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #365642;
+  box-shadow: 0 10px 24px rgb(38 61 53 / 16%);
+}
+
+.chapter-step-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+.chapter-flight-arrow {
+  position: absolute;
+  z-index: 5;
+  inset: 0 auto auto 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.chapter-flight-arrow > path {
+  fill: none;
+  stroke: var(--terracotta);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  filter: drop-shadow(0 2px 3px rgb(38 61 53 / 18%));
+}
+
+.chapter-flight-arrow marker path {
+  fill: var(--terracotta);
+  stroke: none;
+}
+
+.chapter-arrow-icon {
+  display: grid;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  line-height: 1;
+  transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.chapter-step-button:hover:not(:disabled) .chapter-arrow-icon {
+  transform: translateY(4px);
+}
+
+.chapter-step-button:not(:disabled) .chapter-arrow-icon {
+  animation: arrow-drift 2.2s ease-in-out infinite;
+}
+
+@keyframes arrow-drift {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+.chapter-copy {
+  margin: 0;
+  padding: 25px;
+  border: 1px solid #eee8dc;
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 100% 0, rgb(199 118 91 / 10%), transparent 11rem),
+    #f7f3ea;
+  box-shadow: 0 12px 32px rgb(38 61 53 / 5%);
+}
+
+.chapter-copy-column {
+  grid-area: copy;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-self: center;
+  min-width: 0;
+  width: 100%;
+}
+
+.chapter-copy {
+  align-self: stretch;
+}
+
+.chapter-copy .chapter-kicker {
+  margin: 0 0 10px;
+  color: var(--terracotta);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.chapter-copy h3 {
+  margin: 0;
+  font-size: clamp(1.7rem, 3vw, 2.45rem);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+.chapter-copy .chapter-text {
+  margin: 14px 0 0;
+  color: var(--muted);
+}

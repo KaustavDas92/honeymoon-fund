@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ea">
+  <title>Kaustav &amp; Sneha — Twelve Years, One Big Adventure</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/story.css">
+  <link rel="stylesheet" href="css/gallery.css">
+  <link rel="stylesheet" href="css/fund.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="hero" id="welcome-stage">
+    <div class="hero-content">
+      <p class="eyebrow">Kaustav &amp; Sneha · Kolkata · together for 12 years</p>
+      <h1>Our story, <span>still unfolding</span></h1>
+      <p class="hero-copy">
+        From one school fest to a home together, every chapter has brought us closer. Now we're dreaming of the adventure ahead.
+      </p>
+      <button class="hero-link" id="begin-story" type="button">Begin our story <span aria-hidden="true">→</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="story" id="our-story" hidden>
+      <div class="page-shell">
+        <div class="section-heading">
+          <p class="eyebrow">Twelve years, chapter by chapter</p>
+          <h2>One school fest. A whole life together.</h2>
+          <p>
+            A little collection of the places, years, and little moments that made our life together.
+          </p>
+        </div>
+
+        <div class="story-showcase" id="story-showcase">
+          <div class="story-progress">
+            <div class="story-progress-labels">
+              <span>Our story · one chapter at a time</span>
+              <span id="chapter-progress-label">01 / 05</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Story chapter progress" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1">
+              <div class="progress-fill" id="chapter-progress-fill"></div>
+            </div>
+          </div>
+          <div class="chapter-sections" id="chapter-sections" aria-live="polite"></div>
+        </div>
+
+        <div class="story-ending" id="story-ending" hidden>
+          <p class="eyebrow">To our favorite people</p>
+          <h2>One more little surprise.</h2>
+          <p>
+            Thank you for being part of our story. We have one more little thing we'd love to share with you.
+          </p>
+          <button class="next-section-button" id="show-next-adventure" type="button">
+            There's a little more <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="fund" id="honeymoon-fund" hidden>
+      <div class="page-shell fund-content">
+        <button class="fund-back" id="back-to-story" type="button"><span aria-hidden="true">↑</span> Back to our story</button>
+        <p class="eyebrow">A little note from us</p>
+        <h2>Help us make our honeymoon memories.</h2>
+        <p class="fund-copy">
+          Having you celebrate with us is already the greatest gift. If you'd like to give something more, we'd be grateful for a contribution toward our honeymoon. Every little bit will help us make memories we'll treasure for years to come.
+        </p>
+
+        <div class="contribution-card">
+          <img class="qr-image" src="assets/qr-cropped.png" alt="Scan this QR code to contribute to our honeymoon fund">
+          <div>
+            <h3>Our honeymoon fund</h3>
+            <p>Scan the code or use the link to contribute. Thank you for being part of our journey.</p>
+            <a class="contribute-link" id="contribute-link" href="#" target="_blank" rel="noopener noreferrer">Contribute to our honeymoon</a>
+          </div>
+        </div>
+        <footer>
+          Made with love, and 12 years of memories.
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/chapter-view.js" defer></script>
+  <script src="js/chapter-arrows.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
