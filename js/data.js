@@ -2,24 +2,24 @@
   app.data = {
     storyChapters: [
       {
-        title: "The school fest",
-        text: "We met at a school fest in Kolkata. Kaustav was at an all-boys school and Sneha at an all-girls school. One fest brought our worlds together."
+        title: "The Fest",
+        text: "They met at a school fest in Kolkata. Kaustav was at an all-boys school and Sneha at an all-girls school. One fest brought their worlds together."
       },
       {
-        title: "Three months before boards",
-        text: "We started dating just three months before our board exams. Sneha fell in love first—and that became the start of everything."
-      },
-      {
-        title: "Chennai, and the distance",
+        title: "The long distance",
         text: "Kaustav left for Chennai to pursue his bachelor's degree. Somewhere in the long-distance calls and days apart, he realized just how much he loved Sneha."
       },
       {
-        title: "Choosing Kolkata",
-        text: "So Kaustav came back and started college in Kolkata. The miles changed, but the choice was the same: building a life close to Sneha."
+        title: "Figuring our future together",
+        text: "In the years that followed, they supported each other while planning out their futures, making mistakes and learning along the way, falling deeper in love."
+      },
+      {
+        title: "Choosing a Bombay career",
+        text: "Sneha had to move to Bombay for a better career opportunity. But this time, they promised to make the long distance work, and find a way to be together again. And so the frequent visits and syncing calendars began."
       },
       {
         title: "A home together",
-        text: "Over twelve years, we've done short distance, long distance, and every kind of in-between. Today we live together in Kolkata—and we're getting ready for our next chapter."
+        text: "Over twelve years, we've done short distance, long distance, and every kind of in-between. Today, we live together in Bombay and we're getting ready for the next chapter of our lives."
       }
     ],
     photos: [
@@ -41,14 +41,19 @@
       "WhatsApp Image 2026-12-20 at 8.49.56 PM.jpeg",
       "WhatsApp Image 2026-12-20 at 8.51.49 PM.jpeg",
       "WhatsApp Image 2026-12-20 at 8.52.49 PM.jpeg",
-      "WhatsApp Image 2026-12-20 at 8.53.25 PM.jpeg"
+      "WhatsApp Image 2026-12-20 at 8.53.25 PM.jpeg",
+      "WhatsApp Image 2026-12-29 at 1.02.18 PM.jpeg"
     ],
     chapterPhotoGroups: [
-      [0, 1, 2, 3],
-      [4, 5],
-      [6, 7, 8, 9, 10],
-      [11, 12, 13, 14],
-      [15, 16, 17, 18]
+      [0, 1 ,3],
+      [4, 5, 2],
+      // [6,7,2],
+      [6, 7, 19],
+      // [8, 9, 10]
+      [11, 12, 13, 8],
+      // [ 14],
+      [9, 16, 17, 10]
+      // [15, 16, 17, 18]
     ]
   };
 })(window.WeddingPage = window.WeddingPage || {});
